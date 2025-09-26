@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/output.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link rel="icon" href="Image/logooo-removebg-preview.png"
+            type="image/x-icon">
+        <title>TypeMaster</title>
+    </head>
+    <body>
+        <div class="started">
+            <div
+                class="user-input-box hidden fixed w-full h-[100vh] bg-[#0000005e] z-[999999999]">
+                <div
+                    class=" absolute box w-[400px] h-auto bg-white rounded-[20px] shadow-[0_10px_30px_rgba(0,0,0,0.15)] top-1/2 left-1/2 translate-y-[-50%] translate-x-[-50%]">
+                    <h4
+                        class="text-center text-[18px] font-semibold text-[#333] mb-[15px]">Welcome!
+                        Please enter your name</h4>
+                    <input type="text" placeholder="Enter your name" class>
+                    <div class="buttons">
+                        <button class="next btn-edit">Next</button>
+                        <button class="skip btn-edit">Skip</button>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="logo">
+                        <img src="Image/logo.png" alt>
+                    </div>
+
+                    <div class="bars hidden">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                    <ul class="links text-[#959c9d] flex gap-[40px]">
+                        <a href="#" id="home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Sign Up</a>
+                    </ul>
+                </div>
+
+                <div class="info flex justify-between">
+                    <div class="info-text">
+                        <h4 class="h2-edit">TypeMaster <br>
+                            Test your typing speed.</h4>
+                        <p
+                            class="width-[350px] mt-[15px] text-[12px] font-medium leading-[2] text-[#959c9d]">Challenge
+                            yourself and speed up your typing with TypeMaster,
+                            the test that makes typing fun.</p>
+                        <button class="btn-started btn-edit mt-[20px]">Get
+                            Started</button>
+                    </div>
+
+                    <div class="shapes relative">
+                        <div class="shape-1"> <img src="Image/robot.png"
+                                alt></div>
+
+                        <div class="shape-2"></div>
+                    </div>
+                </div>
+                <div id="about">
+                    <div class="image relative">
+                        <img src="Image/shape-1.png" alt>
+                        <img class="robo"
+                            src="Image/robot--2-png.png"
+                            alt>
+                    </div>
+                    <div class="text">
+                        <h4 class="h2-edit">
+                            About this project
+                        </h4>
+                        <p>
+                            I’m just starting to learn Front-End development in
+                            general, and JavaScript in particular. I created
+                            this project to test what I’ve learned so far.
+                            Please excuse any mistakes you might find in it.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="your-name w-full h-full"></div>
+
+                <footer>
+                    <p>Copyright ©2026; Designed by Hyanx<span></span></p>
+                </footer>
+            </div>
+        </div>
+        <script src="JavaScript/index.js"></script>
+        <script src="JavaScript/main.js"></script>
+    </body>
+</html>
